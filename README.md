@@ -39,13 +39,6 @@ This repo includes an Inno Setup installer definition that builds `RocketQuestio
 2. Open `windows/RocketQuestionsSetup.iss` in Inno Setup Compiler.
 3. Build to produce `RocketQuestionsSetup.exe`.
 
-## GitHub Actions Build (Automatic)
-On push to `main`, workflow `.github/workflows/build-windows-setup.yml` builds and uploads:
-- `RocketQuestionsSetup.exe`
-
-Download from:
-- GitHub Actions run artifacts.
-
 ## Notes
 - `requirements.txt` is intentionally minimal because the app uses Python standard library modules.
 - The installer targets Windows 10/11 and uses `winget` for dependency bootstrap when needed.
